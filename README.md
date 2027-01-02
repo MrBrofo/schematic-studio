@@ -36,6 +36,8 @@ You don't have to know what a block is called. Type `flower` and you get poppies
 
 The Materials tab counts every block in stacks, and can break them down to raw materials if you'd rather know how many logs to chop. Click one to see its recipe and where it goes in the build. You can type in how many you already have.
 
+Or let the game count for you. With my [Schematic Progress](https://github.com/MrBrofo/schematic-progress) mod, Studio knows what's in your inventory, your backpack and any chest you pick, and the list only shows what you still have to get.
+
 ![The raw materials of a build, showing what the andesite is used for](docs/materials.jpg)
 
 ## Seeing what's left
